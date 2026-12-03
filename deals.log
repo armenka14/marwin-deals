@@ -851,3 +851,6 @@
 2026-12-03 20:29:56  Telegram ошибка сети: <urlopen error [Errno 104] Connection reset by peer>
 2026-12-03 20:30:44  Telegram ошибка сети: <urlopen error [Errno 104] Connection reset by peer>
 2026-12-03 20:31:21  Отправлено: 40; осталось в очереди: 911
+2026-12-03 22:23:44  GET /v1/catalog/products ошибка (1/5): IncompleteRead(85729 bytes read)
+2026-12-03 22:25:42  Со скидкой >10%: 4656; новых/подешевевших: 912
+2026-12-03 22:30:55  Отправлено: 40; осталось в очереди: 872
