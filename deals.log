@@ -1102,3 +1102,8 @@
 2026-12-15 16:23:39  GET /v1/catalog/categories ошибка (3/5): <urlopen error [Errno 104] Connection reset by peer>
 2026-12-15 16:24:25  GET /v1/catalog/categories ошибка (4/5): <urlopen error [Errno 104] Connection reset by peer>
 2026-12-15 16:25:56  GET /v1/catalog/categories ошибка (5/5): <urlopen error [Errno 104] Connection reset by peer>
+2026-12-15 18:26:25  GET /v1/catalog/products ошибка (1/5): The read operation timed out
+2026-12-15 18:27:00  GET /v1/catalog/products ошибка (2/5): The read operation timed out
+2026-12-15 18:28:47  GET /v1/catalog/products ошибка (1/5): HTTP Error 502: Bad Gateway
+2026-12-15 18:30:54  Со скидкой >10%: 7616; новых/подешевевших: 3157
+2026-12-15 18:35:28  Отправлено: 40; осталось в очереди: 3117
