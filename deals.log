@@ -1171,3 +1171,6 @@
 2026-12-18 08:23:41  GET /v1/catalog/categories ошибка (3/5): <urlopen error [Errno 104] Connection reset by peer>
 2026-12-18 08:24:26  GET /v1/catalog/categories ошибка (4/5): <urlopen error [Errno 104] Connection reset by peer>
 2026-12-18 08:25:57  GET /v1/catalog/categories ошибка (5/5): <urlopen error [Errno 104] Connection reset by peer>
+2026-12-18 10:27:09  Со скидкой >10%: 7586; новых/подешевевших: 2701
+2026-12-18 10:37:16  Telegram ошибка сети: <urlopen error The write operation timed out>
+2026-12-18 10:37:50  Отправлено: 40; осталось в очереди: 2661
