@@ -1209,3 +1209,30 @@
 2026-12-19 18:23:42  GET /v1/catalog/categories ошибка (3/5): <urlopen error [Errno 104] Connection reset by peer>
 2026-12-19 18:24:28  GET /v1/catalog/categories ошибка (4/5): <urlopen error [Errno 104] Connection reset by peer>
 2026-12-19 18:25:58  GET /v1/catalog/categories ошибка (5/5): <urlopen error [Errno 104] Connection reset by peer>
+2026-12-19 20:31:39  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:31:56  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:32:25  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:32:56  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:33:02  GET /v1/catalog/products ошибка (2/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:33:22  GET /v1/catalog/products ошибка (3/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:34:22  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:34:34  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:34:40  GET /v1/catalog/products ошибка (2/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:35:14  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:35:30  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:35:35  GET /v1/catalog/products ошибка (2/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:36:30  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:36:36  GET /v1/catalog/products ошибка (2/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:36:57  GET /v1/catalog/products ошибка (3/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:37:57  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:38:25  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:38:46  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:38:52  GET /v1/catalog/products ошибка (2/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:39:48  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:40:12  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:40:18  GET /v1/catalog/products ошибка (2/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:40:53  GET /v1/catalog/products ошибка (1/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:40:59  GET /v1/catalog/products ошибка (2/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:41:20  GET /v1/catalog/products ошибка (3/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:42:06  GET /v1/catalog/products ошибка (4/5): HTTP Error 500: Internal Server Error
+2026-12-19 20:43:38  GET /v1/catalog/products ошибка (5/5): HTTP Error 500: Internal Server Error
