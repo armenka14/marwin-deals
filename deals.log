@@ -1413,3 +1413,8 @@
 2026-12-25 16:30:46  Отправлено: 40; осталось в очереди: 1499
 2026-12-25 18:27:02  Со скидкой >10%: 7661; новых/подешевевших: 1499
 2026-12-25 18:31:50  Отправлено: 40; осталось в очереди: 1459
+2026-12-25 20:23:15  GET /v1/catalog/categories ошибка (1/5): <urlopen error [Errno 104] Connection reset by peer>
+2026-12-25 20:23:21  GET /v1/catalog/categories ошибка (2/5): <urlopen error [Errno 104] Connection reset by peer>
+2026-12-25 20:23:42  GET /v1/catalog/categories ошибка (3/5): <urlopen error [Errno 104] Connection reset by peer>
+2026-12-25 20:24:27  GET /v1/catalog/categories ошибка (4/5): <urlopen error [Errno 104] Connection reset by peer>
+2026-12-25 20:25:58  GET /v1/catalog/categories ошибка (5/5): <urlopen error [Errno 104] Connection reset by peer>
